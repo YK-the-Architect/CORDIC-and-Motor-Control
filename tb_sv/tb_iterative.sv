@@ -37,7 +37,7 @@ module tb_iterative;
   logic clk = 0;
   always #5 clk = ~clk;
 
-  cordic_if #(.W(W)) vif (clk);
+  cordic_if #(.W(W), .N(N)) vif (clk);
 
   cordic_ss #(.WIDTH(W), .ITER(N)) dut (
     .clk      (clk),

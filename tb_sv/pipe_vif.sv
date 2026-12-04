@@ -28,4 +28,25 @@ interface cordic_pipe_if #(parameter int W = 16, parameter int TAG_W = 4) (input
   modport mon (input clk, rst, in_valid, out_ready, mode_cl, mode_rv, x_in, y_in, z_in, in_tag,
                      in_ready, out_valid, ovf, x_corr, y_corr, z, out_tag);
 
+  // ---------------------------------------------------------------- assertions
+  // Protocol rules, checked every clock (the reference model checks values and order).
+
+  // B1: a result never has X/Z bits
+  b_no_x:    assert property (@(posedge clk) disable iff (rst)
+                              out_valid |-> !$isunknown({x_corr, y_corr, z, ovf, out_tag}))
+               else $error("B1: X on outputs with out_valid");
+  // B2: a stalled result holds still until it is taken
+  b_hold:    assert property (@(posedge clk) disable iff (rst)
+                              out_valid && !out_ready |=>
+                              out_valid && $stable({x_corr, y_corr, z, ovf, out_tag}))
+               else $error("B2: stalled result changed or vanished");
+  // B3: the driver holds an op steady until it is taken (checks the testbench side)
+  b_in_hold: assert property (@(posedge clk) disable iff (rst)
+                              in_valid && !in_ready |=>
+                              in_valid && $stable({mode_cl, mode_rv, x_in, y_in, z_in, in_tag}))
+               else $error("B3: op changed before it was taken");
+  // B4: out_valid is low right after reset
+  b_rst:     assert property (@(posedge clk) $fell(rst) |-> !out_valid)
+               else $error("B4: out_valid high right after reset");
+
 endinterface
