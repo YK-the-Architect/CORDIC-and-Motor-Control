@@ -1,18 +1,59 @@
-set link_library {/apps/toshiba/sjsu/synopsys/tc240c/tc240c.db_NOMIN25 /apps/synopsys/I-2013.12-SP5/libraries/syn/dw_foundation.sldb}
-set target_library {/apps/toshiba/sjsu/synopsys/tc240c/tc240c.db_NOMIN25}
+# synthesis.script : Design Compiler script for the CORDIC engines.
+# Called by rundc from the rtl/ folder:
+#   ./rundc cordic_ss   -c clk -r rst -p 10
+#   ./rundc cordic_pipe -c clk -r rst -p 10
+# rundc exports FILENAME, CLOCK, RESET and PERIOD; defaults below if one is missing.
 
-read_verilog "./two_gates.v"
+# ---------------------------------------------------------------- settings from rundc
+proc env_or {name default} {
+    if {[info exists ::env($name)] && $::env($name) ne ""} { return $::env($name) }
+    return $default
+}
+set DESIGN [env_or FILENAME cordic_ss]
+set CLK    [env_or CLOCK    clk]
+set RST    [env_or RESET    rst]
+set PERIOD [env_or PERIOD   10]
+echo "Synthesizing $DESIGN: clock $CLK, period $PERIOD ns, reset $RST"
 
-current_design two_gates
+# ---------------------------------------------------------------- libraries
+set target_library    {/apps/toshiba/sjsu/synopsys/tc240c/tc240c.db_NOMIN25}
+set synthetic_library {dw_foundation.sldb}
+set link_library      [concat * $target_library $synthetic_library]
 
+# ---------------------------------------------------------------- read the RTL
+# every .sv in this folder (both engines and their blocks), as SystemVerilog
+analyze -format sverilog [glob *.sv]
+elaborate $DESIGN -parameters "WIDTH=16,ITER=16"
+
+# elaborate names the design after its parameters (cordic_ss_WIDTH16_ITER16); rename it back
+set elab [get_object_name [current_design]]
+if {$elab ne $DESIGN} { rename_design $elab $DESIGN }
+current_design $DESIGN
+link
+uniquify
 check_design
-set_driving_cell -lib_cell CND2X1 [all_inputs]
-set_max_delay 3.0 -from [all_inputs] -to [all_outputs]
 
+# ---------------------------------------------------------------- constraints
+create_clock -name $CLK -period $PERIOD [get_ports $CLK]
+set_dont_touch_network [get_ports $CLK]
+
+set data_in [remove_from_collection [all_inputs] [get_ports $CLK]]
+set_driving_cell -lib_cell CND2X1 $data_in
+set_input_delay  0 -clock $CLK $data_in
+set_output_delay 0 -clock $CLK [all_outputs]
+
+# reset fans out to every flop: treat it as ideal (buffered later in layout)
+set_drive 0 [get_ports $RST]
+set_ideal_network [get_ports $RST]
+
+# ---------------------------------------------------------------- synthesis
 compile_ultra
 
+# ---------------------------------------------------------------- reports
 report_timing -max_paths 1
+report_area
+report_power
+report_constraint -all_violators
 
-write -hierarchy -format verilog -output two_gates_script.v
-
+write -hierarchy -format verilog -output ${DESIGN}_syn.v
 quit
