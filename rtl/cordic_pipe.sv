@@ -1,5 +1,5 @@
 //Pipelined CORDIC engine: takes a new operation every clock and gives the same results as
-//cordic_ss, bit for bit (tb_pipeline and tb_pipe_exhaustive check this).
+//cordic_ss, bit for bit (tb/ref/tb_ref_pipe.sv checks this against the reference model).
 //
 //Every iteration has its own add/subs with a fixed shift and a fixed angle, so there is no
 //barrel shifter, no angle table mux and no input mux. The gain correction x K is a carry-save

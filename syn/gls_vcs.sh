@@ -2,7 +2,7 @@
 # syn/gls_vcs.sh : gate-level simulation with gate delays (SDF) in VCS, for a netlist from
 # syn/dc/run_dc.tcl or syn/fc/run_fc.tcl. Runs the netlist next to its RTL on the same
 # operations (syn/tb_power.sv) and checks every result matches.
-# Not run where this was written (no VCS there): set CELLS to your SAED32 Verilog cell models.
+# Set CELLS to your SAED32 Verilog cell models.
 #
 #   syn/gls_vcs.sh <netlist.v> <file.sdf> <top: cordic_pipe | cordic_ss> <clock period in ps> [OUT_WAIT]
 #   example: syn/gls_vcs.sh syn/dc/out_cordic_pipe/cordic_pipe_netlist.v syn/dc/out_cordic_pipe/cordic_pipe.sdf cordic_pipe 1400

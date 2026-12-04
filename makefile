@@ -16,7 +16,7 @@ MAKEFILE_DIR := $(abspath $(dir $(lastword $(MAKEFILE_LIST))))
 
 # Project source directories
 RTL_DIR := $(MAKEFILE_DIR)/rtl
-TB_DIR  := $(MAKEFILE_DIR)/tb
+TB_DIR  := $(MAKEFILE_DIR)/tb/ref
 
 # Simulation output directory
 # $(CURDIR) is the directory where make was invoked
@@ -25,8 +25,7 @@ SIM_DIR := $(CURDIR)/sim_$(RUN_TIMESTAMP)
 
 # Testbench file and top-level module
 # These must be supplied on the command line
-#TB  ?= tb_cordic.sv
-TOP ?= tb_cordic
+TOP ?= tb_ref_ss
 
 #ifeq ($(strip $(TB)),)
 #$(error Missing testbench. Use: make TB=<testbench_file> TOP=<top_module>)

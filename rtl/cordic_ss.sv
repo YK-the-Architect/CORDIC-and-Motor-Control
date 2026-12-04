@@ -3,8 +3,8 @@
 module cordic_ss #(
     parameter WIDTH = 8,
     parameter ITER = 8,
-    //guard bits in the lanes (RTL change 3). ceil(log2 N) + 1: tb_datatypes showed divide needs
-    //the extra bit to stay within 2 LSB at W = 16 (2.4 LSB with ceil(log2 N)). 0 turns them off.
+    //guard bits in the lanes (RTL change 3). ceil(log2 N) + 1: divide needs the extra bit to stay
+    //within 2 LSB at W = 16 (above 2 LSB with ceil(log2 N)). 0 turns them off.
     parameter G = $clog2(ITER) + 1,
     //1: out_valid one clock later, so the output stage gets 2 clocks (a multicycle path, see
     //control.sv and syn/cordic_ss_mcp.sdc). 0: as before.

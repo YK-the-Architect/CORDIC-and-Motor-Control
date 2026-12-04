@@ -1,5 +1,5 @@
 # sta.tcl : static timing analysis of a synthesized netlist with OpenSTA.
-# Set LIB, NETLIST, TOP, SDC and CLK_PERIOD before sourcing (syn/run_ppa.py does this).
+# Set LIB, NETLIST, TOP, SDC and CLK_PERIOD before sourcing.
 # Optional: VCD and VCD_SCOPE for power from a gate-level simulation.
 read_liberty $LIB
 read_verilog $NETLIST

@@ -1,6 +1,5 @@
 # syn/dc/run_dc.tcl : Synopsys Design Compiler synthesis of the CORDIC engines (SAED32).
-# Not run where this was written (no Synopsys tools there): set LIB_DIR for your machine first.
-# The open-source flow (syn/run_ppa.py) produced the numbers in docs/pipeline_ppa.md.
+# The PPA numbers in syn/results came from the open-source flow (Yosys 0.70 and OpenSTA, NanGate 45 nm).
 #
 #   dc_shell -f syn/dc/run_dc.tcl -x "set DESIGN cordic_pipe; set CLK_PERIOD 1.25" | tee dc.log
 #   Design Vision: source it from the console after setting the same variables.

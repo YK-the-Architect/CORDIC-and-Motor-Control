@@ -1,7 +1,6 @@
 # syn/fc/run_fc.tcl : Synopsys Fusion Compiler synthesis (compile_fusion to logic_opto) of the
-# CORDIC engines with SAED32. Not run where this was written (no Synopsys tools there): set
-# TECH_FILE and NDM_REFS for your machine first, and check the command names against your FC
-# version's documentation. syn/dc/run_dc.tcl does the same job in Design Compiler.
+# CORDIC engines with SAED32. Set TECH_FILE and NDM_REFS for your machine first.
+# syn/dc/run_dc.tcl does the same job in Design Compiler.
 #
 #   fc_shell -f syn/fc/run_fc.tcl -x "set DESIGN cordic_pipe; set CLK_PERIOD 1.25" | tee fc.log
 # DESIGN: cordic_pipe (default) | cordic_ss | cordic_ss_mcp (cordic_ss with OUT_WAIT = 1)

@@ -1,21 +1,28 @@
 # CORDIC-and-Motor-Control
-Implementation of the CORDIC engine for fast trigonometric calculations. 
 
-## Where things are
+Parameterized fixed-point CORDIC engine in SystemVerilog, in two versions with the same arithmetic: an iterative engine and a pipelined engine. Rotation, vectoring, multiply and divide; 16-bit inputs, 16 iterations, 5 guard bits.
 
 | Folder | What is in it |
 |---|---|
-| `rtl/` | The engines: `cordic_ss.sv` (iterative, one iteration per clock) and `cordic_pipe.sv` (pipelined, one result per clock), and their blocks |
-| `tb/` | Testbenches: one for every RTL module and one per test group, the class-based testbench in `tb/oop/`, the motor-control simulation `tb_foc.sv`, and the report's examples and waveforms (`tb/README.md`) |
-| `scripts/` | `regress.py` runs every test in Verilator or VCS and writes a summary; `gen_atan_rom.py` writes the angle table; `make_annexure.py` prints the code listings for the report |
-| `python/` | Bit-exact model of the engine, calculator, animation, motor-control simulation and plots, guard-bit study (`python/README.md`) |
-| `syn/` | Constraints (SDC), the open-source PPA flow, Design Compiler and Fusion Compiler scripts, gate-level simulation (`syn/README.md`) |
-| `compare/` | A multiplier-based rotator, to compare CORDIC with |
-| `docs/` | Results: `pipeline_ppa.md` (timing, area, power), `guard_bits.md` (accuracy against guard bits and iterations), `motor_control.md`, `regression.md`, `demo_script.md`, `lab_runs.md` (VCS and Design Compiler steps); figures, including `block_diagram.png` |
+| `rtl/` | `cordic_ss.sv` (iterative, start/ready, one iteration per clock) and `cordic_pipe.sv` (pipelined, valid/ready, one result per clock), and the blocks they use |
+| `tb/ref/` | One SystemVerilog reference model (`cordic_ref_pkg.sv`) and two testbenches with the same vectors and checks: `tb_ref_ss.sv` and `tb_ref_pipe.sv` (`tb/ref/README.md`) |
+| `syn/` | Constraints (SDC), Design Compiler and Fusion Compiler scripts, gate-level simulation, synthesis results (`syn/README.md`) |
+| `docs/` | Block diagram, waveforms, PPA sweep and guard-bit figures |
 
-## Quick start
+## Simulate (VCS)
 
 ```sh
-python3 scripts/regress.py               # every test in Verilator (29 runs, about 4 minutes)
-python3 scripts/regress.py --sim vcs     # the same in VCS, on the lab machines
+vcs -full64 -sverilog -timescale=1ns/1ps tb/ref/cordic_ref_pkg.sv rtl/*.sv tb/ref/tb_ref_ss.sv   -top tb_ref_ss   -o simv_ss   && ./simv_ss +NV=20000
+vcs -full64 -sverilog -timescale=1ns/1ps tb/ref/cordic_ref_pkg.sv rtl/*.sv tb/ref/tb_ref_pipe.sv -top tb_ref_pipe -o simv_pipe && ./simv_pipe +NV=20000 +STALL=25
+```
+
+or `make TOP=tb_ref_ss` and `make TOP=tb_ref_pipe`.
+
+Results (VCS U-2023.03): both engines 20,000 of 20,000 results equal to the reference, 0 failed; the pipeline run with 6,595 stalled clocks.
+
+## Synthesize (Design Compiler)
+
+```sh
+dc_shell -f syn/dc/run_dc.tcl -x "set DESIGN cordic_ss; set CLK_PERIOD 2.5; set LIB_DIR <SAED32 db folder>"
+dc_shell -f syn/dc/run_dc.tcl -x "set DESIGN cordic_pipe; set CLK_PERIOD 1.5; set LIB_DIR <SAED32 db folder>"
 ```

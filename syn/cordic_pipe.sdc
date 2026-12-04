@@ -40,4 +40,4 @@ set_max_transition $MAX_TRAN [current_design]
 # on consecutive clocks: there is no multicycle path. Every path is used by some operation:
 # there is no false path. The stall enable and the skid buffer are ordinary one-clock paths,
 # and in_ready comes from a flop, so there is no combinational path from out_ready to
-# in_ready that would need a set_max_delay. See docs/pipeline_ppa.md.
+# in_ready that would need a set_max_delay.
