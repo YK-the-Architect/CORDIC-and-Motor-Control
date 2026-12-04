@@ -1,0 +1,750 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -nets
+        -max_paths 10
+        -transition_time
+        -capacitance
+Design : cordic_pipe
+Version: V-2023.12-SP5
+Date   : Fri Dec  4 10:35:22 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: NOMIN25   Library: tc240c
+Wire Load Model Mode: top
+
+  Startpoint: g_cut[16].u_cut/q_reg[61]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_cut_c/q_reg[176]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  g_cut[16].u_cut/q_reg[61]/CP (CFD1QX4)                            0.04      0.00 #     0.00 r
+  g_cut[16].u_cut/q_reg[61]/Q (CFD1QX4)                             0.07      0.28       0.28 f
+  g_cut[16].u_cut/q[61] (net)                   3        56.22                0.00       0.28 f
+  g_cut[16].u_cut/q[61] (pipe_cut_77_1_1_0)                                   0.00       0.28 f
+  it_q[16][x][15] (net)                                  56.22                0.00       0.28 f
+  U2730/Z (CIVX4)                                                   0.26      0.10       0.38 r
+  n614 (net)                                    9       230.18                0.00       0.38 r
+  u_kx/in[2][21] (csa_tree_N8_W42_1)                                          0.00       0.38 r
+  u_kx/in[2][21] (net)                                  230.18                0.00       0.38 r
+  u_kx/U35/Z (CEOX4)                                                0.21      0.15       0.54 r
+  u_kx/n239 (net)                               2        34.00                0.00       0.54 r
+  u_kx/U4/Z (CENX1)                                                 0.29      0.18       0.71 r
+  u_kx/g_level.nxt[2][27] (net)                 1        23.42                0.00       0.71 r
+  u_kx/g_level.u_next/in[2][27] (csa_tree_N6_W42_1)                           0.00       0.71 r
+  u_kx/g_level.u_next/in[2][27] (net)                    23.42                0.00       0.71 r
+  u_kx/g_level.u_next/U93/S (CFA1X1)                                0.13      0.36       1.07 f
+  u_kx/g_level.u_next/g_level.nxt[0][27] (net)
+                                                1        23.42                0.00       1.07 f
+  u_kx/g_level.u_next/g_level.u_next/in[0][27] (csa_tree_N4_W42_1)            0.00       1.07 f
+  u_kx/g_level.u_next/g_level.u_next/in[0][27] (net)     23.42                0.00       1.07 f
+  u_kx/g_level.u_next/g_level.u_next/U28/S (CFA1X1)                 0.20      0.39       1.46 r
+  u_kx/g_level.u_next/g_level.u_next/g_level.nxt[0][27] (net)
+                                                2        39.65                0.00       1.46 r
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/in[0][27] (csa_tree_N3_W42_1)
+                                                                              0.00       1.46 r
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/in[0][27] (net)
+                                                         39.65                0.00       1.46 r
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/U15/Z (CEO3X1)
+                                                                    0.10      0.18       1.64 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/g_level.nxt[0][27] (net)
+                                                1         8.03                0.00       1.64 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/g_level.u_next/in[0][27] (csa_tree_N2_W42_1)
+                                                                              0.00       1.64 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/g_level.u_next/in[0][27] (net)
+                                                          8.03                0.00       1.64 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/g_level.u_next/s[27] (csa_tree_N2_W42_1)
+                                                                              0.00       1.64 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/s[27] (net)
+                                                          8.03                0.00       1.64 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/s[27] (csa_tree_N3_W42_1)
+                                                                              0.00       1.64 f
+  u_kx/g_level.u_next/g_level.u_next/s[27] (net)          8.03                0.00       1.64 f
+  u_kx/g_level.u_next/g_level.u_next/s[27] (csa_tree_N4_W42_1)                0.00       1.64 f
+  u_kx/g_level.u_next/s[27] (net)                         8.03                0.00       1.64 f
+  u_kx/g_level.u_next/s[27] (csa_tree_N6_W42_1)                               0.00       1.64 f
+  u_kx/s[27] (net)                                        8.03                0.00       1.64 f
+  u_kx/s[27] (csa_tree_N8_W42_1)                                              0.00       1.64 f
+  kx_s[27] (net)                                          8.03                0.00       1.64 f
+  U2287/Z (CMX2X1)                                                  0.09      0.20       1.84 f
+  n978 (net)                                    1         8.03                0.00       1.84 f
+  u_cut_c/d[176] (pipe_cut_197_1_1)                                           0.00       1.84 f
+  u_cut_c/d[176] (net)                                    8.03                0.00       1.84 f
+  u_cut_c/U11/Z (CMX2X1)                                            0.09      0.19       2.03 f
+  u_cut_c/n67 (net)                             1         7.43                0.00       2.03 f
+  u_cut_c/q_reg[176]/D (CFD1QX2)                                    0.09      0.00       2.03 f
+  data arrival time                                                                      2.03
+
+  clock clk (rise edge)                                                       2.30       2.30
+  clock network delay (ideal)                                                 0.00       2.30
+  clock uncertainty                                                          -0.05       2.25
+  u_cut_c/q_reg[176]/CP (CFD1QX2)                                             0.00       2.25 r
+  library setup time                                                         -0.22       2.03
+  data required time                                                                     2.03
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     2.03
+  data arrival time                                                                     -2.03
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.00
+
+
+  Startpoint: g_cut[16].u_cut/q_reg[60]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_cut_c/q_reg[179]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  g_cut[16].u_cut/q_reg[60]/CP (CFD1QX4)                            0.04      0.00 #     0.00 r
+  g_cut[16].u_cut/q_reg[60]/Q (CFD1QX4)                             0.15      0.30       0.30 r
+  g_cut[16].u_cut/q[60] (net)                  10       120.25                0.00       0.30 r
+  g_cut[16].u_cut/q[60] (pipe_cut_77_1_1_0)                                   0.00       0.30 r
+  it_q[16][x][14] (net)                                 120.25                0.00       0.30 r
+  U2365/Z (CIVX4)                                                   0.11      0.09       0.39 f
+  n613 (net)                                    6       154.96                0.00       0.39 f
+  u_kx/in[2][20] (csa_tree_N8_W42_1)                                          0.00       0.39 f
+  u_kx/in[2][20] (net)                                  154.96                0.00       0.39 f
+  u_kx/U41/Z (CEOX4)                                                0.11      0.15       0.54 f
+  u_kx/n236 (net)                               2        46.65                0.00       0.54 f
+  u_kx/U158/Z (CNIVX1)                                              0.07      0.11       0.65 f
+  u_kx/n207 (net)                               1        17.00                0.00       0.65 f
+  u_kx/U131/Z (CENX1)                                               0.12      0.16       0.81 f
+  u_kx/g_level.nxt[2][29] (net)                 2        17.65                0.00       0.81 f
+  u_kx/g_level.u_next/in[2][29] (csa_tree_N6_W42_1)                           0.00       0.81 f
+  u_kx/g_level.u_next/in[2][29] (net)                    17.65                0.00       0.81 f
+  u_kx/g_level.u_next/g_level.u_next/in[1][30] (csa_tree_N4_W42_1)            0.00       0.81 f
+  u_kx/g_level.u_next/g_level.u_next/in[1][30] (net)     17.65                0.00       0.81 f
+  u_kx/g_level.u_next/g_level.u_next/U9/Z (CNIVX1)                  0.11      0.13       0.94 f
+  u_kx/g_level.u_next/g_level.u_next/n34 (net)
+                                                1        31.89                0.00       0.94 f
+  u_kx/g_level.u_next/g_level.u_next/U50/S (CFA1X1)                 0.14      0.38       1.32 r
+  u_kx/g_level.u_next/g_level.u_next/g_level.nxt[0][30] (net)
+                                                1        23.42                0.00       1.32 r
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/in[0][30] (csa_tree_N3_W42_1)
+                                                                              0.00       1.32 r
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/in[0][30] (net)
+                                                         23.42                0.00       1.32 r
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/U19/S (CFA1X1)
+                                                                    0.10      0.32       1.64 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/g_level.nxt[0][30] (net)
+                                                1         8.03                0.00       1.64 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/g_level.u_next/in[0][30] (csa_tree_N2_W42_1)
+                                                                              0.00       1.64 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/g_level.u_next/in[0][30] (net)
+                                                          8.03                0.00       1.64 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/g_level.u_next/s[30] (csa_tree_N2_W42_1)
+                                                                              0.00       1.64 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/s[30] (net)
+                                                          8.03                0.00       1.64 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/s[30] (csa_tree_N3_W42_1)
+                                                                              0.00       1.64 f
+  u_kx/g_level.u_next/g_level.u_next/s[30] (net)          8.03                0.00       1.64 f
+  u_kx/g_level.u_next/g_level.u_next/s[30] (csa_tree_N4_W42_1)                0.00       1.64 f
+  u_kx/g_level.u_next/s[30] (net)                         8.03                0.00       1.64 f
+  u_kx/g_level.u_next/s[30] (csa_tree_N6_W42_1)                               0.00       1.64 f
+  u_kx/s[30] (net)                                        8.03                0.00       1.64 f
+  u_kx/s[30] (csa_tree_N8_W42_1)                                              0.00       1.64 f
+  kx_s[30] (net)                                          8.03                0.00       1.64 f
+  U2320/Z (CMX2X1)                                                  0.09      0.20       1.84 f
+  cs_d[xs][30] (net)                            1         8.03                0.00       1.84 f
+  u_cut_c/d[179] (pipe_cut_197_1_1)                                           0.00       1.84 f
+  u_cut_c/d[179] (net)                                    8.03                0.00       1.84 f
+  u_cut_c/U249/Z (CMX2X1)                                           0.09      0.19       2.03 f
+  u_cut_c/n182 (net)                            1         7.43                0.00       2.03 f
+  u_cut_c/q_reg[179]/D (CFD1QX2)                                    0.09      0.00       2.03 f
+  data arrival time                                                                      2.03
+
+  clock clk (rise edge)                                                       2.30       2.30
+  clock network delay (ideal)                                                 0.00       2.30
+  clock uncertainty                                                          -0.05       2.25
+  u_cut_c/q_reg[179]/CP (CFD1QX2)                                             0.00       2.25 r
+  library setup time                                                         -0.22       2.03
+  data required time                                                                     2.03
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     2.03
+  data arrival time                                                                     -2.03
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.00
+
+
+  Startpoint: g_cut[16].u_cut/q_reg[57]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_cut_c/q_reg[128]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  g_cut[16].u_cut/q_reg[57]/CP (CFD1QX2)                            0.04      0.00 #     0.00 r
+  g_cut[16].u_cut/q_reg[57]/Q (CFD1QX2)                             0.19      0.29       0.29 r
+  g_cut[16].u_cut/q[57] (net)                   5        82.30                0.00       0.29 r
+  g_cut[16].u_cut/q[57] (pipe_cut_77_1_1_0)                                   0.00       0.29 r
+  it_q[16][x][11] (net)                                  82.30                0.00       0.29 r
+  U2020/Z (CIVX4)                                                   0.11      0.09       0.38 f
+  n610 (net)                                    8       145.12                0.00       0.38 f
+  u_kx/in[2][17] (csa_tree_N8_W42_1)                                          0.00       0.38 f
+  u_kx/in[2][17] (net)                                  145.12                0.00       0.38 f
+  u_kx/U228/Z (CEOX2)                                               0.12      0.17       0.55 f
+  u_kx/n241 (net)                               2        34.00                0.00       0.55 f
+  u_kx/U234/Z (CENX1)                                               0.17      0.19       0.74 f
+  u_kx/g_level.nxt[2][20] (net)                 1        34.69                0.00       0.74 f
+  u_kx/g_level.u_next/in[2][20] (csa_tree_N6_W42_1)                           0.00       0.74 f
+  u_kx/g_level.u_next/in[2][20] (net)                    34.69                0.00       0.74 f
+  u_kx/g_level.u_next/U50/S (CFA1X1)                                0.14      0.40       1.14 r
+  u_kx/g_level.u_next/g_level.nxt[0][20] (net)
+                                                1        23.42                0.00       1.14 r
+  u_kx/g_level.u_next/g_level.u_next/in[0][20] (csa_tree_N4_W42_1)            0.00       1.14 r
+  u_kx/g_level.u_next/g_level.u_next/in[0][20] (net)     23.42                0.00       1.14 r
+  u_kx/g_level.u_next/g_level.u_next/U52/S (CFA1X1)                 0.15      0.36       1.50 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.nxt[0][20] (net)
+                                                2        39.65                0.00       1.50 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/in[0][20] (csa_tree_N3_W42_1)
+                                                                              0.00       1.50 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/in[0][20] (net)
+                                                         39.65                0.00       1.50 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/U27/CO (CFA1X1)
+                                                                    0.12      0.23       1.73 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/g_level.nxt[1][21] (net)
+                                                1         7.91                0.00       1.73 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/g_level.u_next/in[1][21] (csa_tree_N2_W42_1)
+                                                                              0.00       1.73 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/g_level.u_next/in[1][21] (net)
+                                                          7.91                0.00       1.73 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/g_level.u_next/c[21] (csa_tree_N2_W42_1)
+                                                                              0.00       1.73 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/c[21] (net)
+                                                          7.91                0.00       1.73 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/c[21] (csa_tree_N3_W42_1)
+                                                                              0.00       1.73 f
+  u_kx/g_level.u_next/g_level.u_next/c[21] (net)          7.91                0.00       1.73 f
+  u_kx/g_level.u_next/g_level.u_next/c[21] (csa_tree_N4_W42_1)                0.00       1.73 f
+  u_kx/g_level.u_next/c[21] (net)                         7.91                0.00       1.73 f
+  u_kx/g_level.u_next/c[21] (csa_tree_N6_W42_1)                               0.00       1.73 f
+  u_kx/c[21] (net)                                        7.91                0.00       1.73 f
+  u_kx/c[21] (csa_tree_N8_W42_1)                                              0.00       1.73 f
+  kx_c[21] (net)                                          7.91                0.00       1.73 f
+  U4581/Z (CNR2IX1)                                                 0.06      0.11       1.84 f
+  cs_d[xc][21] (net)                            1         8.03                0.00       1.84 f
+  u_cut_c/d[128] (pipe_cut_197_1_1)                                           0.00       1.84 f
+  u_cut_c/d[128] (net)                                    8.03                0.00       1.84 f
+  u_cut_c/U232/Z (CMX2X1)                                           0.09      0.19       2.03 f
+  u_cut_c/n131 (net)                            1         7.43                0.00       2.03 f
+  u_cut_c/q_reg[128]/D (CFD1QX2)                                    0.09      0.00       2.03 f
+  data arrival time                                                                      2.03
+
+  clock clk (rise edge)                                                       2.30       2.30
+  clock network delay (ideal)                                                 0.00       2.30
+  clock uncertainty                                                          -0.05       2.25
+  u_cut_c/q_reg[128]/CP (CFD1QX2)                                             0.00       2.25 r
+  library setup time                                                         -0.22       2.03
+  data required time                                                                     2.03
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     2.03
+  data arrival time                                                                     -2.03
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.00
+
+
+  Startpoint: g_cut[16].u_cut/q_reg[23]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_cut_c/q_reg[40]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  g_cut[16].u_cut/q_reg[23]/CP (CFD1QX4)                            0.04      0.00 #     0.00 r
+  g_cut[16].u_cut/q_reg[23]/Q (CFD1QX4)                             0.15      0.30       0.30 r
+  g_cut[16].u_cut/q[23] (net)                  10       114.54                0.00       0.30 r
+  g_cut[16].u_cut/q[23] (pipe_cut_77_1_1_0)                                   0.00       0.30 r
+  it_q[16][y][0] (net)                                  114.54                0.00       0.30 r
+  u_ky/in[6][17] (csa_tree_N8_W42_0)                                          0.00       0.30 r
+  u_ky/in[6][17] (net)                                  114.54                0.00       0.30 r
+  u_ky/U134/Z (CNR2X1)                                              0.11      0.09       0.39 f
+  u_ky/N360 (net)                               2        27.63                0.00       0.39 f
+  u_ky/U9/Z (CAOR1XL)                                               0.13      0.25       0.64 f
+  u_ky/n83 (net)                                1        17.00                0.00       0.64 f
+  u_ky/U37/Z (CIVX2)                                                0.16      0.07       0.71 r
+  u_ky/n95 (net)                                2        51.69                0.00       0.71 r
+  u_ky/U213/Z (CENX1)                                               0.37      0.18       0.89 r
+  u_ky/g_level.nxt[2][15] (net)                 1        34.69                0.00       0.89 r
+  u_ky/g_level.u_next/in[2][15] (csa_tree_N6_W42_0)                           0.00       0.89 r
+  u_ky/g_level.u_next/in[2][15] (net)                    34.69                0.00       0.89 r
+  u_ky/g_level.u_next/U100/S (CFA1X1)                               0.17      0.40       1.29 f
+  u_ky/g_level.u_next/g_level.nxt[0][15] (net)
+                                                2        47.99                0.00       1.29 f
+  u_ky/g_level.u_next/g_level.u_next/in[0][15] (csa_tree_N4_W42_0)            0.00       1.29 f
+  u_ky/g_level.u_next/g_level.u_next/in[0][15] (net)     47.99                0.00       1.29 f
+  u_ky/g_level.u_next/g_level.u_next/U18/CO (CFA1X1)                0.14      0.27       1.57 f
+  u_ky/g_level.u_next/g_level.u_next/g_level.nxt[1][16] (net)
+                                                2        22.09                0.00       1.57 f
+  u_ky/g_level.u_next/g_level.u_next/g_level.u_next/in[1][16] (csa_tree_N3_W42_0)
+                                                                              0.00       1.57 f
+  u_ky/g_level.u_next/g_level.u_next/g_level.u_next/in[1][16] (net)
+                                                         22.09                0.00       1.57 f
+  u_ky/g_level.u_next/g_level.u_next/g_level.u_next/U58/Z (CAN2XL)
+                                                                    0.05      0.11       1.68 f
+  u_ky/g_level.u_next/g_level.u_next/g_level.u_next/N138 (net)
+                                                1         4.08                0.00       1.68 f
+  u_ky/g_level.u_next/g_level.u_next/g_level.u_next/g_level.u_next/in[1][17] (csa_tree_N2_W42_0)
+                                                                              0.00       1.68 f
+  u_ky/g_level.u_next/g_level.u_next/g_level.u_next/g_level.u_next/in[1][17] (net)
+                                                          4.08                0.00       1.68 f
+  u_ky/g_level.u_next/g_level.u_next/g_level.u_next/g_level.u_next/c[17] (csa_tree_N2_W42_0)
+                                                                              0.00       1.68 f
+  u_ky/g_level.u_next/g_level.u_next/g_level.u_next/c[17] (net)
+                                                          4.08                0.00       1.68 f
+  u_ky/g_level.u_next/g_level.u_next/g_level.u_next/c[17] (csa_tree_N3_W42_0)
+                                                                              0.00       1.68 f
+  u_ky/g_level.u_next/g_level.u_next/c[17] (net)          4.08                0.00       1.68 f
+  u_ky/g_level.u_next/g_level.u_next/c[17] (csa_tree_N4_W42_0)                0.00       1.68 f
+  u_ky/g_level.u_next/c[17] (net)                         4.08                0.00       1.68 f
+  u_ky/g_level.u_next/c[17] (csa_tree_N6_W42_0)                               0.00       1.68 f
+  u_ky/c[17] (net)                                        4.08                0.00       1.68 f
+  u_ky/c[17] (csa_tree_N8_W42_0)                                              0.00       1.68 f
+  ky_c[17] (net)                                          4.08                0.00       1.68 f
+  U1715/Z (CNR2IXL)                                                 0.06      0.10       1.78 f
+  cs_d[yc][17] (net)                            1         4.17                0.00       1.78 f
+  u_cut_c/d[40] (pipe_cut_197_1_1)                                            0.00       1.78 f
+  u_cut_c/d[40] (net)                                     4.17                0.00       1.78 f
+  u_cut_c/U44/Z (CMX2XL)                                            0.08      0.20       1.98 f
+  u_cut_c/n43 (net)                             1         2.74                0.00       1.98 f
+  u_cut_c/q_reg[40]/D (CFD1QXL)                                     0.08      0.00       1.98 f
+  data arrival time                                                                      1.98
+
+  clock clk (rise edge)                                                       2.30       2.30
+  clock network delay (ideal)                                                 0.00       2.30
+  clock uncertainty                                                          -0.05       2.25
+  u_cut_c/q_reg[40]/CP (CFD1QXL)                                              0.00       2.25 r
+  library setup time                                                         -0.27       1.98
+  data required time                                                                     1.98
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.98
+  data arrival time                                                                     -1.98
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.00
+
+
+  Startpoint: g_cut[16].u_cut/q_reg[59]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_cut_c/q_reg[175]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  g_cut[16].u_cut/q_reg[59]/CP (CFD1QX4)                            0.04      0.00 #     0.00 r
+  g_cut[16].u_cut/q_reg[59]/Q (CFD1QX4)                             0.09      0.30       0.30 f
+  g_cut[16].u_cut/q[59] (net)                   8       107.59                0.00       0.30 f
+  g_cut[16].u_cut/q[59] (pipe_cut_77_1_1_0)                                   0.00       0.30 f
+  it_q[16][x][13] (net)                                 107.59                0.00       0.30 f
+  U2403/Z (CIVX4)                                                   0.19      0.08       0.38 r
+  n612 (net)                                    7       154.22                0.00       0.38 r
+  u_kx/in[2][19] (csa_tree_N8_W42_1)                                          0.00       0.38 r
+  u_kx/in[2][19] (net)                                  154.22                0.00       0.38 r
+  u_kx/U221/Z (CEOX2)                                               0.26      0.17       0.54 r
+  u_kx/n237 (net)                               2        34.00                0.00       0.54 r
+  u_kx/U224/Z (CENX1)                                               0.37      0.20       0.74 r
+  u_kx/g_level.nxt[2][25] (net)                 1        34.69                0.00       0.74 r
+  u_kx/g_level.u_next/in[2][25] (csa_tree_N6_W42_1)                           0.00       0.74 r
+  u_kx/g_level.u_next/in[2][25] (net)                    34.69                0.00       0.74 r
+  u_kx/g_level.u_next/U95/S (CFA1X1)                                0.13      0.37       1.11 f
+  u_kx/g_level.u_next/g_level.nxt[0][25] (net)
+                                                1        23.42                0.00       1.11 f
+  u_kx/g_level.u_next/g_level.u_next/in[0][25] (csa_tree_N4_W42_1)            0.00       1.11 f
+  u_kx/g_level.u_next/g_level.u_next/in[0][25] (net)     23.42                0.00       1.11 f
+  u_kx/g_level.u_next/g_level.u_next/U27/CO (CFA1X1)                0.21      0.30       1.41 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.nxt[1][26] (net)
+                                                2        59.07                0.00       1.41 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/in[1][26] (csa_tree_N3_W42_1)
+                                                                              0.00       1.41 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/in[1][26] (net)
+                                                         59.07                0.00       1.41 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/U17/Z (CEO3X1)
+                                                                    0.10      0.24       1.65 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/g_level.nxt[0][26] (net)
+                                                1         8.03                0.00       1.65 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/g_level.u_next/in[0][26] (csa_tree_N2_W42_1)
+                                                                              0.00       1.65 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/g_level.u_next/in[0][26] (net)
+                                                          8.03                0.00       1.65 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/g_level.u_next/s[26] (csa_tree_N2_W42_1)
+                                                                              0.00       1.65 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/s[26] (net)
+                                                          8.03                0.00       1.65 f
+  u_kx/g_level.u_next/g_level.u_next/g_level.u_next/s[26] (csa_tree_N3_W42_1)
+                                                                              0.00       1.65 f
+  u_kx/g_level.u_next/g_level.u_next/s[26] (net)          8.03                0.00       1.65 f
+  u_kx/g_level.u_next/g_level.u_next/s[26] (csa_tree_N4_W42_1)                0.00       1.65 f
+  u_kx/g_level.u_next/s[26] (net)                         8.03                0.00       1.65 f
+  u_kx/g_level.u_next/s[26] (csa_tree_N6_W42_1)                               0.00       1.65 f
+  u_kx/s[26] (net)                                        8.03                0.00       1.65 f
+  u_kx/s[26] (csa_tree_N8_W42_1)                                              0.00       1.65 f
+  kx_s[26] (net)                                          8.03                0.00       1.65 f
+  U2309/Z (CMX2X1)                                                  0.09      0.20       1.85 f
+  cs_d[xs][26] (net)                            1         9.12                0.00       1.85 f
+  u_cut_c/d[175] (pipe_cut_197_1_1)                                           0.00       1.85 f
+  u_cut_c/d[175] (net)                                    9.12                0.00       1.85 f
+  u_cut_c/U79/Z (CMXI2X1)                                           0.19      0.11       1.95 r
+  u_cut_c/n229 (net)                            1         4.00                0.00       1.95 r
+  u_cut_c/U80/Z (CIVXL)                                             0.07      0.08       2.03 f
+  u_cut_c/n178 (net)                            1         7.43                0.00       2.03 f
+  u_cut_c/q_reg[175]/D (CFD1QX2)                                    0.07      0.00       2.03 f
+  data arrival time                                                                      2.03
+
+  clock clk (rise edge)                                                       2.30       2.30
+  clock network delay (ideal)                                                 0.00       2.30
+  clock uncertainty                                                          -0.05       2.25
+  u_cut_c/q_reg[175]/CP (CFD1QX2)                                             0.00       2.25 r
+  library setup time                                                         -0.22       2.03
+  data required time                                                                     2.03
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     2.03
+  data arrival time                                                                     -2.03
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.00
+
+
+  Startpoint: g_cut[14].u_cut/q_reg[7]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: g_cut[15].u_cut/q_reg[15]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  g_cut[14].u_cut/q_reg[7]/CP (CFD1QXL)                             0.04      0.00 #     0.00 r
+  g_cut[14].u_cut/q_reg[7]/Q (CFD1QXL)                              0.25      0.37       0.37 r
+  g_cut[14].u_cut/q[7] (net)                    4        20.52                0.00       0.37 r
+  g_cut[14].u_cut/q[7] (pipe_cut_77_1_1_2)                                    0.00       0.37 r
+  g_iter[14].a[z][7] (net)                               20.52                0.00       0.37 r
+  g_iter[14].u_z/a[7] (add_sub_WIDTH23_3)                                     0.00       0.37 r
+  g_iter[14].u_z/a[7] (net)                              20.52                0.00       0.37 r
+  g_iter[14].u_z/U76/Z (CIVXL)                                      0.12      0.12       0.48 f
+  g_iter[14].u_z/n120 (net)                     4        20.44                0.00       0.48 f
+  g_iter[14].u_z/U77/Z (CNR2XL)                                     0.25      0.12       0.60 r
+  g_iter[14].u_z/n46 (net)                      2         7.92                0.00       0.60 r
+  g_iter[14].u_z/U78/Z (CND2XL)                                     0.07      0.09       0.69 f
+  g_iter[14].u_z/n48 (net)                      1         3.78                0.00       0.69 f
+  g_iter[14].u_z/U81/Z (COND1XL)                                    0.28      0.13       0.82 r
+  g_iter[14].u_z/n60 (net)                      2         8.33                0.00       0.82 r
+  g_iter[14].u_z/U82/Z (CIVXL)                                      0.14      0.13       0.95 f
+  g_iter[14].u_z/n91 (net)                      5        24.41                0.00       0.95 f
+  g_iter[14].u_z/U132/Z (CNR2XL)                                    0.36      0.16       1.10 r
+  g_iter[14].u_z/n145 (net)                     2        13.65                0.00       1.10 r
+  g_iter[14].u_z/U180/Z (CND2XL)                                    0.17      0.15       1.25 f
+  g_iter[14].u_z/n146 (net)                     1        17.21                0.00       1.25 f
+  g_iter[14].u_z/U181/Z (CEOX1)                                     0.06      0.18       1.44 f
+  g_iter[14].u_z/n156 (net)                     1         4.22                0.00       1.44 f
+  g_iter[14].u_z/U19/Z (CMX2XL)                                     0.10      0.21       1.65 f
+  g_iter[14].u_z/sum_diff[15] (net)             1         8.03                0.00       1.65 f
+  g_iter[14].u_z/sum_diff[15] (add_sub_WIDTH23_3)                             0.00       1.65 f
+  g_iter[14].z_s[15] (net)                                8.03                0.00       1.65 f
+  U4003/Z (CMX2X1)                                                  0.08      0.19       1.84 f
+  g_iter[14].b[z][15] (net)                     1         6.52                0.00       1.84 f
+  g_cut[15].u_cut/d[15] (pipe_cut_77_1_1_1)                                   0.00       1.84 f
+  g_cut[15].u_cut/d[15] (net)                             6.52                0.00       1.84 f
+  g_cut[15].u_cut/U93/Z (CAOR1X1)                                   0.07      0.14       1.98 f
+  g_cut[15].u_cut/n186 (net)                    1         2.74                0.00       1.98 f
+  g_cut[15].u_cut/q_reg[15]/D (CFD1QXL)                             0.07      0.00       1.98 f
+  data arrival time                                                                      1.98
+
+  clock clk (rise edge)                                                       2.30       2.30
+  clock network delay (ideal)                                                 0.00       2.30
+  clock uncertainty                                                          -0.05       2.25
+  g_cut[15].u_cut/q_reg[15]/CP (CFD1QXL)                                      0.00       2.25 r
+  library setup time                                                         -0.27       1.98
+  data required time                                                                     1.98
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     1.98
+  data arrival time                                                                     -1.98
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.00
+
+
+  Startpoint: u_cut_k/q_reg[6]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_q_reg[ov]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                        Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------
+  clock clk (rise edge)                                        0.00       0.00
+  clock network delay (ideal)                                  0.00       0.00
+  u_cut_k/q_reg[6]/CP (CFD1QX2)                      0.04      0.00 #     0.00 r
+  u_cut_k/q_reg[6]/Q (CFD1QX2)                       0.12      0.26       0.26 r
+  u_cut_k/q[6] (net)             5        44.21                0.00       0.26 r
+  u_cut_k/q[6] (pipe_cut_113_1_1)                              0.00       0.26 r
+  pr_q[z][6] (net)                        44.21                0.00       0.26 r
+  U3379/Z (CND2X1)                                   0.07      0.07       0.33 f
+  n1760 (net)                    1         7.85                0.00       0.33 f
+  U2232/Z (COR3X1)                                   0.12      0.26       0.59 f
+  n2091 (net)                    1        17.00                0.00       0.59 f
+  U2233/Z (CIVX2)                                    0.10      0.05       0.64 r
+  n892 (net)                     4        26.63                0.00       0.64 r
+  U3380/Z (CND2X1)                                   0.17      0.12       0.76 f
+  n2060 (net)                    5        42.16                0.00       0.76 f
+  U3384/Z (CND2IX1)                                  0.13      0.16       0.91 f
+  n2047 (net)                    4        33.27                0.00       0.91 f
+  U3654/Z (CNR2XL)                                   0.45      0.19       1.10 r
+  n2002 (net)                    1        18.35                0.00       1.10 r
+  U3655/Z (CEOX1)                                    0.28      0.21       1.31 r
+  n2012 (net)                    2        16.79                0.00       1.31 r
+  U2244/Z (CAOR1X2)                                  0.11      0.18       1.49 r
+  n2394 (net)                    3        38.00                0.00       1.49 r
+  U1721/Z (CIVXL)                                    0.05      0.05       1.54 f
+  n895 (net)                     1         4.01                0.00       1.54 f
+  U4426/Z (CNR2XL)                                   0.17      0.09       1.63 r
+  n2402 (net)                    1         3.66                0.00       1.63 r
+  U4430/Z (CND3XL)                                   0.16      0.12       1.76 f
+  n2406 (net)                    1         8.55                0.00       1.76 f
+  U4432/Z (CNR3X1)                                   0.28      0.11       1.86 r
+  n2411 (net)                    2         7.26                0.00       1.86 r
+  U4437/Z (COND3XL)                                  0.12      0.12       1.98 f
+  n453 (net)                     1         2.74                0.00       1.98 f
+  m_q_reg[ov]/D (CFD1QXL)                            0.12      0.00       1.98 f
+  data arrival time                                                       1.98
+
+  clock clk (rise edge)                                        2.30       2.30
+  clock network delay (ideal)                                  0.00       2.30
+  clock uncertainty                                           -0.05       2.25
+  m_q_reg[ov]/CP (CFD1QXL)                                     0.00       2.25 r
+  library setup time                                          -0.27       1.98
+  data required time                                                      1.98
+  -------------------------------------------------------------------------------
+  data required time                                                      1.98
+  data arrival time                                                      -1.98
+  -------------------------------------------------------------------------------
+  slack (MET)                                                             0.00
+
+
+  Startpoint: y_in[1] (input port clocked by clk)
+  Endpoint: g_cut[0].u_cut/q_reg[73]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  input external delay                                                        0.57       0.57 f
+  y_in[1] (in)                                                      0.16      0.05       0.62 f
+  y_in[1] (net)                                 2        14.93                0.00       0.62 f
+  U1610/Z (COR2X2)                                                  0.12      0.22       0.84 f
+  n632 (net)                                    2        47.86                0.00       0.84 f
+  U1616/Z (CIVX4)                                                   0.14      0.07       0.91 r
+  n651 (net)                                    7        96.91                0.00       0.91 r
+  U1591/Z (CND2X1)                                                  0.11      0.09       1.00 f
+  n943 (net)                                    1        19.52                0.00       1.00 f
+  U1615/Z (CNR2X2)                                                  0.19      0.09       1.08 r
+  n1310 (net)                                   2        29.65                0.00       1.08 r
+  U1969/Z (CIVX1)                                                   0.10      0.09       1.17 f
+  n800 (net)                                    2        35.01                0.00       1.17 f
+  U1614/Z (CIVX2)                                                   0.12      0.06       1.23 r
+  n635 (net)                                    2        35.35                0.00       1.23 r
+  U1594/Z (CIVX2)                                                   0.06      0.05       1.28 f
+  n623 (net)                                    1        21.32                0.00       1.28 f
+  U1593/Z (CNR2X2)                                                  0.17      0.09       1.37 r
+  n2324 (net)                                   2        22.12                0.00       1.37 r
+  U1971/Z (CNR3X2)                                                  0.09      0.07       1.43 f
+  n1320 (net)                                   2        23.85                0.00       1.43 f
+  U1970/Z (CNR2X2)                                                  0.15      0.07       1.50 r
+  n1325 (net)                                   1        17.00                0.00       1.50 r
+  U1901/Z (CIVX2)                                                   0.08      0.07       1.57 f
+  n728 (net)                                    2        35.35                0.00       1.57 f
+  U1613/Z (CANR1X2)                                                 0.20      0.07       1.64 r
+  n727 (net)                                    1         9.49                0.00       1.64 r
+  U1579/Z (CNR2X1)                                                  0.07      0.07       1.71 f
+  n726 (net)                                    1         8.79                0.00       1.71 f
+  U1892/Z (CND2X1)                                                  0.09      0.04       1.75 r
+  n1337 (net)                                   1         3.70                0.00       1.75 r
+  U2771/Z (COND1XL)                                                 0.09      0.06       1.81 f
+  n1348 (net)                                   1         3.50                0.00       1.81 f
+  U2779/Z (CANR1XL)                                                 0.24      0.08       1.89 r
+  in_s[ov] (net)                                1         3.74                0.00       1.89 r
+  g_cut[0].u_cut/d[73] (pipe_cut_77_1_1_16)                                   0.00       1.89 r
+  g_cut[0].u_cut/d[73] (net)                              3.74                0.00       1.89 r
+  g_cut[0].u_cut/U11/Z (CND2XL)                                     0.07      0.09       1.98 f
+  g_cut[0].u_cut/n23 (net)                      1         3.74                0.00       1.98 f
+  g_cut[0].u_cut/U10/Z (CND2XL)                                     0.15      0.06       2.05 r
+  g_cut[0].u_cut/n72 (net)                      1         7.43                0.00       2.05 r
+  g_cut[0].u_cut/q_reg[73]/D (CFD1QX2)                              0.15      0.00       2.05 r
+  data arrival time                                                                      2.05
+
+  clock clk (rise edge)                                                       2.30       2.30
+  clock network delay (ideal)                                                 0.00       2.30
+  clock uncertainty                                                          -0.05       2.25
+  g_cut[0].u_cut/q_reg[73]/CP (CFD1QX2)                                       0.00       2.25 r
+  library setup time                                                         -0.20       2.05
+  data required time                                                                     2.05
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     2.05
+  data arrival time                                                                     -2.05
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.00
+
+
+  Startpoint: g_cut[6].u_cut/q_reg[76]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: g_cut[7].u_cut/q_reg[73]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  g_cut[6].u_cut/q_reg[76]/CP (CFD1QX2)                             0.04      0.00 #     0.00 r
+  g_cut[6].u_cut/q_reg[76]/Q (CFD1QX2)                              0.11      0.26       0.26 r
+  g_cut[6].u_cut/q[76] (net)                    3        36.18                0.00       0.26 r
+  g_cut[6].u_cut/q[76] (pipe_cut_77_1_1_10)                                   0.00       0.26 r
+  g_iter[6].a[cl] (net)                                  36.18                0.00       0.26 r
+  U3957/Z (CNIVX4)                                                  0.22      0.16       0.42 r
+  n2647 (net)                                  20       180.14                0.00       0.42 r
+  U1859/Z (CNR2IX1)                                                 0.07      0.07       0.49 f
+  g_iter[6].ys[14] (net)                        3        11.47                0.00       0.49 f
+  g_iter[6].u_x/b[14] (add_sub_WIDTH23_29)                                    0.00       0.49 f
+  g_iter[6].u_x/b[14] (net)                              11.47                0.00       0.49 f
+  g_iter[6].u_x/U215/Z (CNR2XL)                                     0.40      0.15       0.65 r
+  g_iter[6].u_x/n324 (net)                      4        15.52                0.00       0.65 r
+  g_iter[6].u_x/U217/Z (CNR2XL)                                     0.10      0.11       0.76 f
+  g_iter[6].u_x/n105 (net)                      2        12.38                0.00       0.76 f
+  g_iter[6].u_x/U22/Z (CANR1XL)                                     0.37      0.14       0.90 r
+  g_iter[6].u_x/n26 (net)                       1        10.33                0.00       0.90 r
+  g_iter[6].u_x/U82/Z (COND1X1)                                     0.10      0.12       1.02 f
+  g_iter[6].u_x/n25 (net)                       1         9.99                0.00       1.02 f
+  g_iter[6].u_x/U81/Z (CANR1X1)                                     0.33      0.16       1.18 r
+  g_iter[6].u_x/n423 (net)                      3        22.92                0.00       1.18 r
+  g_iter[6].u_x/U80/Z (COND1X1)                                     0.12      0.11       1.29 f
+  g_iter[6].u_x/n113 (net)                      1        18.55                0.00       1.29 f
+  g_iter[6].u_x/U246/Z (CENX1)                                      0.13      0.14       1.43 f
+  g_iter[6].u_x/n114 (net)                      1        19.18                0.00       1.43 f
+  g_iter[6].u_x/U94/Z (CND2X2)                                      0.10      0.05       1.49 r
+  g_iter[6].u_x/n115 (net)                      1        23.33                0.00       1.49 r
+  g_iter[6].u_x/U247/Z (COND1X2)                                    0.14      0.10       1.59 f
+  g_iter[6].u_x/sum_diff[22] (net)              2        43.64                0.00       1.59 f
+  g_iter[6].u_x/U95/Z (CEOX2)                                       0.10      0.16       1.76 f
+  g_iter[6].u_x/overflow (net)                  1        19.52                0.00       1.76 f
+  g_iter[6].u_x/overflow (add_sub_WIDTH23_29)                                 0.00       1.76 f
+  g_iter[6].x_o (net)                                    19.52                0.00       1.76 f
+  U1855/Z (CNR2X2)                                                  0.12      0.06       1.82 r
+  n912 (net)                                    1         8.79                0.00       1.82 r
+  U1711/Z (CND2X1)                                                  0.07      0.07       1.88 f
+  g_iter[6].b[ov] (net)                         1         6.52                0.00       1.88 f
+  g_cut[7].u_cut/d[73] (pipe_cut_77_1_1_9)                                    0.00       1.88 f
+  g_cut[7].u_cut/d[73] (net)                              6.52                0.00       1.88 f
+  g_cut[7].u_cut/U15/Z (CAOR1X1)                                    0.07      0.15       2.03 f
+  g_cut[7].u_cut/n100 (net)                     1         7.43                0.00       2.03 f
+  g_cut[7].u_cut/q_reg[73]/D (CFD1QX2)                              0.07      0.00       2.03 f
+  data arrival time                                                                      2.03
+
+  clock clk (rise edge)                                                       2.30       2.30
+  clock network delay (ideal)                                                 0.00       2.30
+  clock uncertainty                                                          -0.05       2.25
+  g_cut[7].u_cut/q_reg[73]/CP (CFD1QX2)                                       0.00       2.25 r
+  library setup time                                                         -0.22       2.03
+  data required time                                                                     2.03
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     2.03
+  data arrival time                                                                     -2.03
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.00
+
+
+  Startpoint: g_cut[10].u_cut/q_reg[12]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: g_cut[11].u_cut/q_reg[73]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                       0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  g_cut[10].u_cut/q_reg[12]/CP (CFD1QXL)                            0.04      0.00 #     0.00 r
+  g_cut[10].u_cut/q_reg[12]/Q (CFD1QXL)                             0.15      0.41       0.41 f
+  g_cut[10].u_cut/q[12] (net)                   4        20.22                0.00       0.41 f
+  g_cut[10].u_cut/q[12] (pipe_cut_77_1_1_6)                                   0.00       0.41 f
+  g_iter[10].a[z][12] (net)                              20.22                0.00       0.41 f
+  g_iter[10].u_z/a[12] (add_sub_WIDTH23_15)                                   0.00       0.41 f
+  g_iter[10].u_z/a[12] (net)                             20.22                0.00       0.41 f
+  g_iter[10].u_z/U4/Z (CNIVXL)                                      0.08      0.12       0.53 f
+  g_iter[10].u_z/n6 (net)                       2         8.34                0.00       0.53 f
+  g_iter[10].u_z/U154/Z (CNR2XL)                                    0.18      0.09       0.62 r
+  g_iter[10].u_z/n181 (net)                     1         4.12                0.00       0.62 r
+  g_iter[10].u_z/U32/Z (CNIVXL)                                     0.12      0.13       0.74 r
+  g_iter[10].u_z/n23 (net)                      2         8.07                0.00       0.74 r
+  g_iter[10].u_z/U158/Z (CND2XL)                                    0.19      0.13       0.88 f
+  g_iter[10].u_z/n114 (net)                     1        21.32                0.00       0.88 f
+  g_iter[10].u_z/U39/Z (CNR2X2)                                     0.18      0.09       0.97 r
+  g_iter[10].u_z/n212 (net)                     3        24.73                0.00       0.97 r
+  g_iter[10].u_z/U166/Z (CND2XL)                                    0.11      0.10       1.08 f
+  g_iter[10].u_z/n120 (net)                     1         9.99                0.00       1.08 f
+  g_iter[10].u_z/U19/Z (CANR1X1)                                    0.25      0.13       1.21 r
+  g_iter[10].u_z/n123 (net)                     2        11.93                0.00       1.21 r
+  g_iter[10].u_z/U167/Z (CEOXL)                                     0.33      0.22       1.43 r
+  g_iter[10].u_z/n121 (net)                     1         8.03                0.00       1.43 r
+  g_iter[10].u_z/U168/Z (CMX2X1)                                    0.13      0.19       1.62 r
+  g_iter[10].u_z/sum_diff[22] (net)             2        22.52                0.00       1.62 r
+  g_iter[10].u_z/U173/Z (CEOX1)                                     0.23      0.16       1.78 r
+  g_iter[10].u_z/overflow (net)                 1         9.41                0.00       1.78 r
+  g_iter[10].u_z/overflow (add_sub_WIDTH23_15)                                0.00       1.78 r
+  g_iter[10].z_o (net)                                    9.41                0.00       1.78 r
+  U2785/Z (CNR2X1)                                                  0.07      0.08       1.86 f
+  n1354 (net)                                   1        10.14                0.00       1.86 f
+  U2786/Z (CND2X1)                                                  0.11      0.06       1.92 r
+  g_iter[10].b[ov] (net)                        1        10.47                0.00       1.92 r
+  g_cut[11].u_cut/d[73] (pipe_cut_77_1_1_5)                                   0.00       1.92 r
+  g_cut[11].u_cut/d[73] (net)                            10.47                0.00       1.92 r
+  g_cut[11].u_cut/U12/Z (CIVX1)                                     0.06      0.05       1.97 f
+  g_cut[11].u_cut/n2 (net)                      1         8.59                0.00       1.97 f
+  g_cut[11].u_cut/U6/Z (COND1X1)                                    0.17      0.08       2.04 r
+  g_cut[11].u_cut/n114 (net)                    1         7.43                0.00       2.04 r
+  g_cut[11].u_cut/q_reg[73]/D (CFD1QX2)                             0.17      0.00       2.04 r
+  data arrival time                                                                      2.04
+
+  clock clk (rise edge)                                                       2.30       2.30
+  clock network delay (ideal)                                                 0.00       2.30
+  clock uncertainty                                                          -0.05       2.25
+  g_cut[11].u_cut/q_reg[73]/CP (CFD1QX2)                                      0.00       2.25 r
+  library setup time                                                         -0.20       2.05
+  data required time                                                                     2.05
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     2.05
+  data arrival time                                                                     -2.04
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.00
+
+
+1

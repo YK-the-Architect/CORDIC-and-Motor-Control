@@ -1,0 +1,322 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -max_paths 10
+Design : cordic_pipe
+Version: V-2023.12-SP5
+Date   : Fri Dec  4 10:35:22 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: NOMIN25   Library: tc240c
+Wire Load Model Mode: top
+
+  Startpoint: in_tag[3] (input port clocked by clk)
+  Endpoint: g_cut[0].u_cut/q_reg[72]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.05       0.05 r
+  in_tag[3] (in)                                          0.01       0.06 r
+  g_cut[0].u_cut/d[72] (pipe_cut_77_1_1_16)               0.00       0.06 r
+  g_cut[0].u_cut/U68/Z (CMX2XL)                           0.13       0.19 r
+  g_cut[0].u_cut/q_reg[72]/D (CFD1QXL)                    0.00       0.19 r
+  data arrival time                                                  0.19
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.02       0.02
+  g_cut[0].u_cut/q_reg[72]/CP (CFD1QXL)                   0.00       0.02 r
+  library hold time                                       0.26       0.28
+  data required time                                                 0.28
+  --------------------------------------------------------------------------
+  data required time                                                 0.28
+  data arrival time                                                 -0.19
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.09
+
+
+  Startpoint: in_tag[2] (input port clocked by clk)
+  Endpoint: g_cut[0].u_cut/q_reg[71]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.05       0.05 r
+  in_tag[2] (in)                                          0.01       0.06 r
+  g_cut[0].u_cut/d[71] (pipe_cut_77_1_1_16)               0.00       0.06 r
+  g_cut[0].u_cut/U69/Z (CMX2XL)                           0.13       0.19 r
+  g_cut[0].u_cut/q_reg[71]/D (CFD1QXL)                    0.00       0.19 r
+  data arrival time                                                  0.19
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.02       0.02
+  g_cut[0].u_cut/q_reg[71]/CP (CFD1QXL)                   0.00       0.02 r
+  library hold time                                       0.26       0.28
+  data required time                                                 0.28
+  --------------------------------------------------------------------------
+  data required time                                                 0.28
+  data arrival time                                                 -0.19
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.09
+
+
+  Startpoint: in_tag[1] (input port clocked by clk)
+  Endpoint: g_cut[0].u_cut/q_reg[70]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.05       0.05 r
+  in_tag[1] (in)                                          0.01       0.06 r
+  g_cut[0].u_cut/d[70] (pipe_cut_77_1_1_16)               0.00       0.06 r
+  g_cut[0].u_cut/U71/Z (CMX2XL)                           0.13       0.19 r
+  g_cut[0].u_cut/q_reg[70]/D (CFD1QXL)                    0.00       0.19 r
+  data arrival time                                                  0.19
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.02       0.02
+  g_cut[0].u_cut/q_reg[70]/CP (CFD1QXL)                   0.00       0.02 r
+  library hold time                                       0.26       0.28
+  data required time                                                 0.28
+  --------------------------------------------------------------------------
+  data required time                                                 0.28
+  data arrival time                                                 -0.19
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.09
+
+
+  Startpoint: in_tag[0] (input port clocked by clk)
+  Endpoint: g_cut[0].u_cut/q_reg[69]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.05       0.05 r
+  in_tag[0] (in)                                          0.01       0.06 r
+  g_cut[0].u_cut/d[69] (pipe_cut_77_1_1_16)               0.00       0.06 r
+  g_cut[0].u_cut/U66/Z (CMX2XL)                           0.13       0.19 r
+  g_cut[0].u_cut/q_reg[69]/D (CFD1QXL)                    0.00       0.19 r
+  data arrival time                                                  0.19
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.02       0.02
+  g_cut[0].u_cut/q_reg[69]/CP (CFD1QXL)                   0.00       0.02 r
+  library hold time                                       0.26       0.28
+  data required time                                                 0.28
+  --------------------------------------------------------------------------
+  data required time                                                 0.28
+  data arrival time                                                 -0.19
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.09
+
+
+  Startpoint: z_in[13] (input port clocked by clk)
+  Endpoint: g_cut[0].u_cut/q_reg[18]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.05       0.05 r
+  z_in[13] (in)                                           0.01       0.06 r
+  g_cut[0].u_cut/d[18] (pipe_cut_77_1_1_16)               0.00       0.06 r
+  g_cut[0].u_cut/U70/Z (CMX2XL)                           0.14       0.21 r
+  g_cut[0].u_cut/q_reg[18]/D (CFD1QX2)                    0.00       0.21 r
+  data arrival time                                                  0.21
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.02       0.02
+  g_cut[0].u_cut/q_reg[18]/CP (CFD1QX2)                   0.00       0.02 r
+  library hold time                                       0.27       0.29
+  data required time                                                 0.29
+  --------------------------------------------------------------------------
+  data required time                                                 0.29
+  data arrival time                                                 -0.21
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.08
+
+
+  Startpoint: z_in[4] (input port clocked by clk)
+  Endpoint: g_cut[0].u_cut/q_reg[9]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.05       0.05 f
+  z_in[4] (in)                                            0.01       0.06 f
+  g_cut[0].u_cut/d[9] (pipe_cut_77_1_1_16)                0.00       0.06 f
+  g_cut[0].u_cut/U33/Z (CIVXL)                            0.07       0.13 r
+  g_cut[0].u_cut/U22/Z (CMXI2X1)                          0.08       0.21 f
+  g_cut[0].u_cut/q_reg[9]/D (CFD1QXL)                     0.00       0.21 f
+  data arrival time                                                  0.21
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.02       0.02
+  g_cut[0].u_cut/q_reg[9]/CP (CFD1QXL)                    0.00       0.02 r
+  library hold time                                       0.25       0.27
+  data required time                                                 0.27
+  --------------------------------------------------------------------------
+  data required time                                                 0.27
+  data arrival time                                                 -0.21
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.06
+
+
+  Startpoint: z_in[3] (input port clocked by clk)
+  Endpoint: g_cut[0].u_cut/q_reg[8]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.05       0.05 f
+  z_in[3] (in)                                            0.01       0.06 f
+  g_cut[0].u_cut/d[8] (pipe_cut_77_1_1_16)                0.00       0.06 f
+  g_cut[0].u_cut/U57/Z (CIVXL)                            0.07       0.13 r
+  g_cut[0].u_cut/U23/Z (CMXI2X1)                          0.08       0.21 f
+  g_cut[0].u_cut/q_reg[8]/D (CFD1QXL)                     0.00       0.21 f
+  data arrival time                                                  0.21
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.02       0.02
+  g_cut[0].u_cut/q_reg[8]/CP (CFD1QXL)                    0.00       0.02 r
+  library hold time                                       0.25       0.27
+  data required time                                                 0.27
+  --------------------------------------------------------------------------
+  data required time                                                 0.27
+  data arrival time                                                 -0.21
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.06
+
+
+  Startpoint: z_in[2] (input port clocked by clk)
+  Endpoint: g_cut[0].u_cut/q_reg[7]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.05       0.05 f
+  z_in[2] (in)                                            0.01       0.06 f
+  g_cut[0].u_cut/d[7] (pipe_cut_77_1_1_16)                0.00       0.06 f
+  g_cut[0].u_cut/U46/Z (CIVXL)                            0.07       0.13 r
+  g_cut[0].u_cut/U24/Z (CMXI2X1)                          0.08       0.21 f
+  g_cut[0].u_cut/q_reg[7]/D (CFD1QXL)                     0.00       0.21 f
+  data arrival time                                                  0.21
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.02       0.02
+  g_cut[0].u_cut/q_reg[7]/CP (CFD1QXL)                    0.00       0.02 r
+  library hold time                                       0.25       0.27
+  data required time                                                 0.27
+  --------------------------------------------------------------------------
+  data required time                                                 0.27
+  data arrival time                                                 -0.21
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.06
+
+
+  Startpoint: z_in[1] (input port clocked by clk)
+  Endpoint: g_cut[0].u_cut/q_reg[6]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.05       0.05 f
+  z_in[1] (in)                                            0.01       0.06 f
+  g_cut[0].u_cut/d[6] (pipe_cut_77_1_1_16)                0.00       0.06 f
+  g_cut[0].u_cut/U40/Z (CIVXL)                            0.07       0.13 r
+  g_cut[0].u_cut/U25/Z (CMXI2X1)                          0.08       0.21 f
+  g_cut[0].u_cut/q_reg[6]/D (CFD1QXL)                     0.00       0.21 f
+  data arrival time                                                  0.21
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.02       0.02
+  g_cut[0].u_cut/q_reg[6]/CP (CFD1QXL)                    0.00       0.02 r
+  library hold time                                       0.25       0.27
+  data required time                                                 0.27
+  --------------------------------------------------------------------------
+  data required time                                                 0.27
+  data arrival time                                                 -0.21
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.06
+
+
+  Startpoint: z_in[0] (input port clocked by clk)
+  Endpoint: g_cut[0].u_cut/q_reg[5]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.05       0.05 f
+  z_in[0] (in)                                            0.01       0.06 f
+  g_cut[0].u_cut/d[5] (pipe_cut_77_1_1_16)                0.00       0.06 f
+  g_cut[0].u_cut/U42/Z (CIVXL)                            0.07       0.13 r
+  g_cut[0].u_cut/U26/Z (CMXI2X1)                          0.08       0.21 f
+  g_cut[0].u_cut/q_reg[5]/D (CFD1QXL)                     0.00       0.21 f
+  data arrival time                                                  0.21
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.02       0.02
+  g_cut[0].u_cut/q_reg[5]/CP (CFD1QXL)                    0.00       0.02 r
+  library hold time                                       0.25       0.27
+  data required time                                                 0.27
+  --------------------------------------------------------------------------
+  data required time                                                 0.27
+  data arrival time                                                 -0.21
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.06
+
+
+1
