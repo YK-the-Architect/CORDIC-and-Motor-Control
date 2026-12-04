@@ -1,0 +1,18 @@
+set link_library {/apps/toshiba/sjsu/synopsys/tc240c/tc240c.db_NOMIN25 /apps/synopsys/I-2013.12-SP5/libraries/syn/dw_foundation.sldb}
+set target_library {/apps/toshiba/sjsu/synopsys/tc240c/tc240c.db_NOMIN25}
+
+read_verilog "./two_gates.v"
+
+current_design two_gates
+
+check_design
+set_driving_cell -lib_cell CND2X1 [all_inputs]
+set_max_delay 3.0 -from [all_inputs] -to [all_outputs]
+
+compile_ultra
+
+report_timing -max_paths 1
+
+write -hierarchy -format verilog -output two_gates_script.v
+
+quit
