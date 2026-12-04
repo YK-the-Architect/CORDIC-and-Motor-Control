@@ -1,0 +1,64 @@
+
+Warning-[LNX_OS_VERUN] Unsupported Linux version
+  Linux version 'Red Hat Enterprise Linux release 9.8 (Plow)' is not supported
+  on 'x86_64' officially, assuming linux compatibility by default. Set 
+  VCS_ARCH_OVERRIDE to linux or suse32 to override.
+  Please refer to release notes for information on supported platforms.
+
+Command: vcs -full64 -sverilog -timescale=1ns/1ps +incdir+tb rtl/add_sub.sv rtl/atan_rom.sv \
+rtl/control.sv rtl/cordic_pipe.sv rtl/cordic_ss.sv rtl/csa_tree.sv rtl/datapath.sv \
+rtl/error_correction.sv rtl/mux.sv rtl/one_shifted.sv rtl/pipe_cut.sv rtl/shifter.sv \
+rtl/sync_reg.sv tb/tb_cordic_pipe_valid_ready.sv -top tb_cordic_pipe_valid_ready \
+-o simv_cordic_rtl -l cordic_rtl_compile.log
+                         Chronologic VCS (TM)
+      Version U-2023.03-SP2-8_Full64 -- Fri Dec  4 11:02:50 2026
+
+                    Copyright (c) 1991 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/add_sub.sv'
+Parsing design file 'rtl/atan_rom.sv'
+Parsing design file 'rtl/control.sv'
+Parsing design file 'rtl/cordic_pipe.sv'
+Parsing design file 'rtl/cordic_ss.sv'
+Parsing design file 'rtl/csa_tree.sv'
+Parsing design file 'rtl/datapath.sv'
+Parsing design file 'rtl/error_correction.sv'
+Parsing design file 'rtl/mux.sv'
+Parsing design file 'rtl/one_shifted.sv'
+Parsing design file 'rtl/pipe_cut.sv'
+Parsing design file 'rtl/shifter.sv'
+Parsing design file 'rtl/sync_reg.sv'
+Parsing design file 'tb/tb_cordic_pipe_valid_ready.sv'
+Top Level Modules:
+       tb_cordic_pipe_valid_ready
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+
+5 modules and 0 UDP read.
+	However, due to incremental compilation, no re-compilation is necessary.
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv_cordic_rtl ]; then chmod a-x ../simv_cordic_rtl; fi
+g++  -o ../simv_cordic_rtl      -rdynamic  -Wl,-rpath='$ORIGIN'/simv_cordic_rtl.daidir \
+-Wl,-rpath=./simv_cordic_rtl.daidir -Wl,-rpath=/apps/synopsys/vcs_2023/vcs/U-2023.03-SP2-8/linux64/lib \
+-L/apps/synopsys/vcs_2023/vcs/U-2023.03-SP2-8/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1 \
+objs/amcQw_d.o  _1485888_archive_1.so _prev_archive_1.so  SIM_l.o      rmapats_mop.o \
+rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf \
+-lsnpsmalloc -lvfs    -lvcsnew -lsimprofile -luclinative /apps/synopsys/vcs_2023/vcs/U-2023.03-SP2-8/linux64/lib/vcs_tls.o \
+-Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive       _vcs_pli_stub_.o   /apps/synopsys/vcs_2023/vcs/U-2023.03-SP2-8/linux64/lib/vcs_save_restore_new.o \
+-ldl  -lc -lm -lpthread -ldl 
+../simv_cordic_rtl up to date
+CPU time: .320 seconds to compile + .225 seconds to elab + .134 seconds to link
