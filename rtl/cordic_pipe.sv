@@ -52,7 +52,7 @@ module cordic_pipe #(
 );
     localparam int IW = WIDTH + 2 + G;        // lane width, as in cordic_ss
     localparam int F  = WIDTH + 2;            // fraction bits of K, as in error_correction
-    localparam logic [F:0] C = (F + 1)'(int'(0.6072529 * (2.0 ** F)));
+    localparam logic [F:0] C = (64'd6072529 * (64'd1 << F)) / 64'd10000000;
     localparam int AW = IW + F + 1;           // x K width, as in error_correction
     localparam int RW = WIDTH + 4;            // a rounded value always fits in WIDTH + 4 bits
     localparam int NC = ITER + 4;             // number of cut points
